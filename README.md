@@ -6,7 +6,7 @@ The project combines image preprocessing, hand segmentation, HOG feature extract
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The project uses the **LeapGestRecog dataset (GTI-UPM / Kaggle)**:
 
@@ -17,7 +17,7 @@ The project uses the **LeapGestRecog dataset (GTI-UPM / Kaggle)**:
 
 ---
 
-## 🔄 Pipeline
+##  Pipeline
 
 ```text
 Preprocessing
@@ -44,7 +44,7 @@ Gesture Prediction
 
 ---
 
-## 📈 Results
+##  Results
 
 | Model | Test Accuracy | 5-Fold CV Mean |
 | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Gesture Prediction
 
 ---
 
-## 🌐 Gradio Application
+##  Gradio Application
 
 The deployed application allows users to upload a hand gesture image and receive:
 
@@ -66,13 +66,13 @@ The deployed application allows users to upload a hand gesture image and receive
 
 ---
 
-## 🛠️ Technologies
+##  Technologies
 
 `Python` · `OpenCV` · `NumPy` · `Scikit-learn` · `HOG` · `PCA` · `SVM` · `Random Forest` · `KNN` · `Gradio`
 
 ---
 
-## 📁 Project Files
+##  Project Files
 
 | File | Description |
 | :--- | :--- |
